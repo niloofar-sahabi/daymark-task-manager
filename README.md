@@ -26,16 +26,22 @@ To run this project locally, follow these steps:
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/niloofar-sahabi/daymark-task-manager.git
-Navigate to the directory:
-bash
+git clone 
+https://github.com/niloofar-sahabi/daymark-task-manager.git
+
+```
+2. Navigate to the directory:
+```bash
 cd daymark-task-manager
-Install dependencies:
-bash
+```
+3. Install dependencies:
+```bash
 npm install
-Start the development server:
-bash
+```
+4. Start the development server:
+```bash
 npm start
+```
 Author
 Niloofar Sahabi
-Full-Stack Developer 
+Full-Stack Developer
