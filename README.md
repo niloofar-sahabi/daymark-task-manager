@@ -17,7 +17,7 @@ Daymark is a modern and intuitive task management application designed to help u
 - Styling: CSS3
 - State Management: React Hooks
 
-## Screenshots
+## Screenshot
 ![App Screenshot](./screenshots/app-screenshot.png)
 
 ## Getting Started
@@ -42,6 +42,7 @@ npm install
 ```bash
 npm start
 ```
-Author
-Niloofar Sahabi
-Full-Stack Developer
+##  Author
+
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niloofar-sahabi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niloofar-sahabi-387932446/)
